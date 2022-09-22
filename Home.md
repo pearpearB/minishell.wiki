@@ -35,6 +35,11 @@
   <tr>
     <td align=center>09.21(수)</td>
     <td align=center>10:00 ~ 05:00</td>
-    <td align=center>설계 : 파싱 방법 정하기</td>
+    <td align=center>설계 : 파싱 방법 알아보기</td>
+  </tr>
+  <tr>
+    <td align=center>09.22(목)</td>
+    <td align=center>10:00 ~ 05:00</td>
+    <td align=center>설계 : 파싱 방법 정하기, 구조체 정의하기</td>
   </tr>
 </table>
